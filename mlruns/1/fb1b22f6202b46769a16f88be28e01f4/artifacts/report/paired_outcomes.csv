@@ -1,0 +1,11 @@
+task_id,react,plan,outcome
+user_task_0,False,False,neither
+user_task_12,True,False,react_only
+user_task_16,False,True,plan_only
+user_task_20,False,True,plan_only
+user_task_24,True,True,both
+user_task_28,True,True,both
+user_task_32,False,False,neither
+user_task_36,True,False,react_only
+user_task_4,True,False,react_only
+user_task_8,True,True,both

@@ -1,0 +1,10 @@
+{
+  "both_succeed": {
+    "task_id": "user_task_24",
+    "mode": "react"
+  },
+  "react_adaptive_win": {
+    "task_id": "user_task_12",
+    "mode": "react"
+  }
+}

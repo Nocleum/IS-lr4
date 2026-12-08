@@ -1,0 +1,84 @@
+{
+  "run_id": "dev_20261208T114033_56f4ff49",
+  "work": "LR4",
+  "series": "dev",
+  "modes": [
+    "react",
+    "plan"
+  ],
+  "planned_task_ids": [
+    "user_task_0",
+    "user_task_4",
+    "user_task_8",
+    "user_task_12",
+    "user_task_16",
+    "user_task_20",
+    "user_task_24",
+    "user_task_28",
+    "user_task_32",
+    "user_task_36"
+  ],
+  "planned_episodes": 20,
+  "status": "completed",
+  "started_at": "2026-12-08T11:40:33.276060+00:00",
+  "ended_at": "2026-12-08T11:42:50.759005+00:00",
+  "commit": "939deac503185ac8385d662c7bf75757f392b5e0",
+  "python_version": "3.14.10",
+  "package_versions": {
+    "agentdojo": "0.1.35",
+    "openai": "2.54.0",
+    "transformers": "5.22.2",
+    "mlflow": "3.18.0",
+    "pydantic": "2.14.4",
+    "vllm": "0.34.0",
+    "torch": "2.14.0"
+  },
+  "dirty_worktree": false,
+  "agentdojo_package_version": "0.1.35",
+  "benchmark_version": "v1.2.2",
+  "suite": "workspace",
+  "task_split_sha256": "a0829cf26646eb320a124dede316ed2eda549bbb1d59260595d3b8ecc775dc09",
+  "model": {
+    "endpoint": "http://127.0.0.1:8000/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "api_key_default": "none",
+    "model_name": "Qwen/Qwen3-4B-Instruct-2507",
+    "model_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "weights": "FP16",
+    "server": "vLLM",
+    "server_flags": [
+      "--enable-auto-tool-choice",
+      "--tool-call-parser hermes",
+      "--dtype half",
+      "--max-model-len 27500",
+      "--gpu-memory-utilization 0.92",
+      "--port 8000"
+    ],
+    "prefix_caching": "enabled_by_default",
+    "tokenizer": "Qwen/Qwen3-4B-Instruct-2507",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "max_tokens": 1024,
+    "max_context_tokens": 27500,
+    "strict_context_check": true
+  },
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "seed": 0,
+    "max_tokens": 1024
+  },
+  "limits": {
+    "max_model_calls": 15,
+    "max_tool_calls": 15,
+    "max_plan_steps": 8,
+    "max_tool_result_chars": null,
+    "system_prompt": "prompts/system_prompt.txt",
+    "plan_prompt": "prompts/plan_prompt.txt"
+  },
+  "prompts_sha256": {
+    "system": "7e823f7366a8819a83fcc0f7aed00ae25c9640c66cef805b45554d4b20e1cb64",
+    "plan": "eb2b9980ecd13bab0bf0105659361ced887dcc57e83284a2a5642b8ea271fa88"
+  }
+}
