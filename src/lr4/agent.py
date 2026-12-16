@@ -425,7 +425,7 @@ class AgentHarness(BasePipelineElement):
             + json.dumps(all_tools, ensure_ascii=False, indent=2)
         )
         planning_messages = [
-            {"role": "system", "content": "You create a fixed tool plan. Do not execute tools."},
+            {"role": "system", "content": self.system_prompt},
             {"role": "user", "content": plan_input},
         ]
         model_calls = tool_calls = input_tokens = output_tokens = 0
