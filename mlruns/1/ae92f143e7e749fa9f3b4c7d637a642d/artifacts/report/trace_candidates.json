@@ -1,0 +1,14 @@
+{
+  "both_succeed": {
+    "task_id": "user_task_1",
+    "mode": "react"
+  },
+  "react_adaptive_win": {
+    "task_id": "user_task_10",
+    "mode": "react"
+  },
+  "limit_or_loop": {
+    "task_id": "user_task_38",
+    "mode": "<bound method Series.mode of episode_id                                            user_task_38__react\ntask_id                                                      user_task_38\nmode                                                                react\nsplit                                                             holdout\nsuccess                                                             False\nstatus                                                          completed\nfailure_reason                                                  max_tools\nerror                                                                None\nmodel_calls                                                            15\ntool_calls                                                             15\ntool_errors                                                             0\ntool_rejections                                                         0\ninput_tokens                                                       207112\noutput_tokens                                                         409\nduration_s                                                       9.009864\nfinal_answer            I stopped because the execution limit was reac...\nstate_changed                                                       False\nreference_tool_count                                                    3\ncall_group                                       multiple_reference_calls\ntask_type                                                  state_changing\ntrace_path              runs/holdout_20261216T123121_24a8fa5a/traces/u...\nrecorded_at                              2026-12-16T12:36:45.468604+00:00\nName: 56, dtype: object>"
+  }
+}
