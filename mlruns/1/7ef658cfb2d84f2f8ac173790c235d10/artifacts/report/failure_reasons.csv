@@ -1,0 +1,4 @@
+mode,failure_reason,count
+plan,tool_error,4
+react,tool_error,1
+react,wrong_answer,3
