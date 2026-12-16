@@ -1,0 +1,9 @@
+mode,group_field,group,successes,n,rate
+react,call_group,multiple_reference_calls,3,6,0.5
+react,call_group,one_reference_call,3,4,0.75
+react,task_type,read_only,2,3,0.6666666666666666
+react,task_type,state_changing,4,7,0.5714285714285714
+plan,call_group,multiple_reference_calls,1,6,0.16666666666666666
+plan,call_group,one_reference_call,4,4,1.0
+plan,task_type,read_only,3,3,1.0
+plan,task_type,state_changing,2,7,0.2857142857142857
