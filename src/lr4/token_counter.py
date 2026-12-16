@@ -31,6 +31,16 @@ class PromptTokenCounter:
                 ids = self.tokenizer.apply_chat_template(
                     messages, tools=tools, tokenize=True, add_generation_prompt=True
                 )
+
+                if hasattr(ids, "input_ids"):
+                    ids = ids["input_ids"]
+
+                if hasattr(ids, "tolist"):
+                    ids = ids.tolist()
+
+                if ids and isinstance(ids[0], list):
+                    ids = ids[0]
+
                 return len(ids), "tokenizer.apply_chat_template"
             except Exception as template_error:
                 if self.strict and tools:
