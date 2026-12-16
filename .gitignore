@@ -7,3 +7,4 @@ runs/
 mlartifacts/
 *.log
 reports/generated/
+utils/

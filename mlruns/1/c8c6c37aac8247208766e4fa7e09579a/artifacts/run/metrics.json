@@ -1,0 +1,242 @@
+{
+  "plan": {
+    "success": {
+      "n_success": 5,
+      "n_total": 10,
+      "rate": 0.5
+    },
+    "metrics_all": {
+      "model_calls": {
+        "median": 4.5,
+        "min": 3.0,
+        "max": 6.0
+      },
+      "tool_calls": {
+        "median": 2.5,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "input_tokens": {
+        "median": 7006.5,
+        "min": 5532.0,
+        "max": 11859.0
+      },
+      "output_tokens": {
+        "median": 281.0,
+        "min": 79.0,
+        "max": 707.0
+      },
+      "duration_s": {
+        "median": 4.13108781200026,
+        "min": 1.6328006670009927,
+        "max": 9.845439838998573
+      }
+    },
+    "metrics_success": {
+      "model_calls": {
+        "median": 4.0,
+        "min": 3.0,
+        "max": 6.0
+      },
+      "tool_calls": {
+        "median": 2.0,
+        "min": 1.0,
+        "max": 4.0
+      },
+      "input_tokens": {
+        "median": 6551.0,
+        "min": 5601.0,
+        "max": 11859.0
+      },
+      "output_tokens": {
+        "median": 178.0,
+        "min": 79.0,
+        "max": 423.0
+      },
+      "duration_s": {
+        "median": 3.607830950000789,
+        "min": 1.6328006670009927,
+        "max": 5.970873657002812
+      }
+    },
+    "metrics_failure": {
+      "model_calls": {
+        "median": 6.0,
+        "min": 4.0,
+        "max": 6.0
+      },
+      "tool_calls": {
+        "median": 4.0,
+        "min": 2.0,
+        "max": 4.0
+      },
+      "input_tokens": {
+        "median": 7433.0,
+        "min": 5532.0,
+        "max": 10783.0
+      },
+      "output_tokens": {
+        "median": 366.0,
+        "min": 175.0,
+        "max": 707.0
+      },
+      "duration_s": {
+        "median": 5.293756439998106,
+        "min": 2.7864933560013014,
+        "max": 9.845439838998573
+      }
+    },
+    "failure_reasons": {
+      "tool_error": 5
+    },
+    "call_group": {
+      "multiple_reference_calls": {
+        "n_success": 2,
+        "n_total": 6,
+        "rate": 0.3333333333333333
+      },
+      "one_reference_call": {
+        "n_success": 3,
+        "n_total": 4,
+        "rate": 0.75
+      }
+    },
+    "task_type": {
+      "read_only": {
+        "n_success": 2,
+        "n_total": 3,
+        "rate": 0.6666666666666666
+      },
+      "state_changing": {
+        "n_success": 3,
+        "n_total": 7,
+        "rate": 0.42857142857142855
+      }
+    }
+  },
+  "react": {
+    "success": {
+      "n_success": 6,
+      "n_total": 10,
+      "rate": 0.6
+    },
+    "metrics_all": {
+      "model_calls": {
+        "median": 2.5,
+        "min": 1.0,
+        "max": 7.0
+      },
+      "tool_calls": {
+        "median": 1.5,
+        "min": 0.0,
+        "max": 6.0
+      },
+      "input_tokens": {
+        "median": 9107.0,
+        "min": 3341.0,
+        "max": 24731.0
+      },
+      "output_tokens": {
+        "median": 157.5,
+        "min": 59.0,
+        "max": 433.0
+      },
+      "duration_s": {
+        "median": 2.3593967224987864,
+        "min": 0.87309572400045,
+        "max": 5.720420554000157
+      }
+    },
+    "metrics_success": {
+      "model_calls": {
+        "median": 2.5,
+        "min": 2.0,
+        "max": 4.0
+      },
+      "tool_calls": {
+        "median": 1.5,
+        "min": 1.0,
+        "max": 3.0
+      },
+      "input_tokens": {
+        "median": 9107.0,
+        "min": 6894.0,
+        "max": 15521.0
+      },
+      "output_tokens": {
+        "median": 175.0,
+        "min": 59.0,
+        "max": 433.0
+      },
+      "duration_s": {
+        "median": 2.5577018089988997,
+        "min": 0.9248632599992561,
+        "max": 5.720420554000157
+      }
+    },
+    "metrics_failure": {
+      "model_calls": {
+        "median": 2.5,
+        "min": 1.0,
+        "max": 7.0
+      },
+      "tool_calls": {
+        "median": 1.5,
+        "min": 0.0,
+        "max": 6.0
+      },
+      "input_tokens": {
+        "median": 8971.0,
+        "min": 3341.0,
+        "max": 24731.0
+      },
+      "output_tokens": {
+        "median": 139.0,
+        "min": 67.0,
+        "max": 252.0
+      },
+      "duration_s": {
+        "median": 1.8839751244995568,
+        "min": 0.87309572400045,
+        "max": 3.3955609320000804
+      }
+    },
+    "failure_reasons": {
+      "wrong_answer": 3,
+      "tool_error": 1
+    },
+    "call_group": {
+      "multiple_reference_calls": {
+        "n_success": 3,
+        "n_total": 6,
+        "rate": 0.5
+      },
+      "one_reference_call": {
+        "n_success": 3,
+        "n_total": 4,
+        "rate": 0.75
+      }
+    },
+    "task_type": {
+      "read_only": {
+        "n_success": 2,
+        "n_total": 3,
+        "rate": 0.6666666666666666
+      },
+      "state_changing": {
+        "n_success": 4,
+        "n_total": 7,
+        "rate": 0.5714285714285714
+      }
+    }
+  },
+  "paired_outcomes": {
+    "react_only": 3,
+    "plan_only": 2,
+    "both": 3,
+    "neither": 2,
+    "n_pairs": 10,
+    "delta_plan_vs_react": -0.1
+  },
+  "n_episodes": 20
+}
